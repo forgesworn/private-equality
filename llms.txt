@@ -2,6 +2,8 @@
 
 > Decide "do two parties hold the same secret — yes/no?" via the Socialist Millionaires' Protocol (OTR variant) over Ristretto255, revealing nothing else on mismatch.
 
+Needs: Node.js or a browser. No network, no money, no account, no Nostr, no Lightning; the caller carries the messages between the two parties.
+
 ## ForgeSworn ecosystem
 
 - [ForgeSworn library guide](https://forgesworn.dev/llms.txt): Find related libraries, tools and integration guides by task and runtime.

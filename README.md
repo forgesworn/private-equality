@@ -8,6 +8,8 @@
 
 Decide *"do two parties hold the same secret — yes/no?"* via the Socialist Millionaires' Protocol over Ristretto255, revealing nothing else on mismatch.
 
+**Needs:** Node.js or a browser. No network, no money, no account, no Nostr, no Lightning; the caller carries the messages between the two parties.
+
 ## What it is
 
 `@forgesworn/private-equality` is a small cryptographic primitive for private equality testing. The consumer derives a canonical secret or codeword, supplies an authenticated channel, and the library runs the Socialist Millionaires' Protocol (OTR's SMP variant, ported to Ristretto255) as a pure state machine, returning a single boolean.
